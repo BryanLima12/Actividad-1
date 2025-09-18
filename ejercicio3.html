@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparte tus Viajes</title>
+    <style>
+    
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    header, footer { background: #f0f0f0; padding: 10px; text-align: center; }
+    nav a { margin: 0 10px; }
+    section { margin-bottom: 20px; }
+    figure { display: inline-block; margin: 10px; }
+    img { max-width: 100%; height: auto; }
+    .grid { display: flex; flex-wrap: wrap; gap: 10px; }
+    .grid figure { width: 200px; }
+    
+    </style>
+</head>
+<body>
+    <!--Encabezado-->
+    <h1>Comparte Viajes</h1>
+    <h2>Nueva York - Central Park</h2>
+    <nav>
+        <a href="#descripción">Descrpción</a><br>
+        <a href="#fotos relacionadas">Fotos relacionadas</a><br>
+        <a href="#comentarios">Comentarios</a><br>
+    </nav>
+    <!--Presentaciones-->
+    <section id="descrpción">
+        <h2>Descrpción</h2>
+        <p>Foto de Randy Connolly</p>
+        <p>Esta foto del Estanque del Conservatorio en <a href="https://google.com" title="Central Park" target="_blank">Central Park</a> en <a href="https://google.com" title="Nueva York" target="_blank">Ciudad de Nueva York</a> fue tomada en Octubre 22, 2021 con una cámara Canon EOS 30D.</p>
+    </section>
+    <img src="central-park.jpg" alt="Central Park" width="500" height="500">
+    <figcaption>Estanque del Conservatorio en Central Park</figcaption>
+    <!-- compartir -->
+<section class="share">
+  <strong>Compartir:</strong>
+  <ul class="share-list">
+    <li><a id="share-email" href="https://mail.google.com/mail/u/0/?hl=es-419" target="_blank">Enviar por email</a></li>
+    <img src="email_16.png" alt="email">
+    <li><a id="share-twitter" href="https://x.com/home" target="_blank">Twitter/X</a></li>
+    <img src="twitter_16.png" alt="Twitter">
+    <li><a id="share-facebook" href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+    <img src="facebook_16.png" alt="Facebook">
+    <li><a id="share-copy" href="#">Copiar enlace</a></li>
+
+    <li><a href="/rss.xml">RSS</a></li>
+    <img src="rss_16.png" alt="">
+    <li><a href="https://flickr.com/tu-usuario" target="_blank" rel="noopener">Flickr</a></li>
+    <img src="flickr_16.png" alt="">
+  </ul>
+</section>
+
+<section>
+<h2>Fotos relacionadas</h2>
+    <div class="grid">
+        <figure>
+            <img src="related-large1.jpg" width="200" height="200">
+        </figure>
+        <figure>
+            <img src="related-large2.jpg" width="200" height="200">
+        </figure>
+        <figure>
+            <img src="related-large3.jpg"  width="150" height="200">
+        </figure>
+    </div>
+</section>
+
+    <section>
+      <h3>Comentarios</h3>
+      <div class="review">
+        <p><strong>Por Ricardo</strong> — 15 Septiembre, 2021</p>
+        <p>Tranquilo con el HDR amigo</p>
+      </div>
+      <div class="review">
+        <p><strong>Por Susana</strong> — 1 Octubre, 2021</p>
+        <p>Amo Central Park</p>
+      </div>
+    </section>
+
+      <footer>
+    <p>Copyright © 2025 Comparte Tus Viajes</p>
+    <p>Unidad de aprendizaje: Tecnologías para el Desarrollo de Aplicaciones Web</p>
+  </footer>
+</body>
+</html>
